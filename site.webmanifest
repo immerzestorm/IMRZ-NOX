@@ -1,0 +1,21 @@
+{
+  "name": "ImmerzeStorm NOX \u2014 IMRZ NOX",
+  "short_name": "IMRZ NOX",
+  "description": "Free online text sharing with no login \u2014 multi-tab Storm Notebook by IMRZ (ImmerzeStorm Studios).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "assets/img/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/nox-logo.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
