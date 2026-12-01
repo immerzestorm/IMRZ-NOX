@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/og-cover.png" alt="ImmerzeStorm NOX (IMRZ NOX) — Free Online Text Sharing Notebook" width="100%" />
+<img src="assets/img/favicon.png" alt="ImmerzeStorm NOX (IMRZ NOX) — Free Online Text Sharing Notebook" width="100%" />
 
 # IMRZ — NOX (`ImmerzeStorm NOX`)
 
