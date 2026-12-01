@@ -1,0 +1,25 @@
+GITHUB REPOSITORY SEO SETUP (Paste into your GitHub Repo's "About" gear icon)
+=============================================================================
+
+Repository Name:
+  IMRZ-NOX
+
+Description (About):
+  ImmerzeStorm NOX (IMRZ NOX / NOX IMRZ) — Fast, free online text sharing notebook with no login, multi-tab workspace, and optional password lock.
+
+Website URL:
+  https://imrznox.pages.dev/
+
+Topics (copy & add as tags in GitHub About):
+  imrz-nox
+  immerzestorm
+  nox-imrz
+  text-sharing
+  free-text-sharing
+  online-notepad
+  no-login
+  multi-tab-editor
+  material-3
+  cloudflare-pages
+  web-app
+  storm-notebook
